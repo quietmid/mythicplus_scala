@@ -28,4 +28,12 @@ scala-cli run . -- --class mage --region us --faction alliance
 You can head to [raider.io](https://raiderio.com/mythic-plus-character-rankings/season-mn-2/eu/druid/all) and verify the first ten. 
 
 Depending when you open this, you might have check you are on the right season. This little project pulls the current season. If you are checking it now, the link is currently directed MN Season2
+
+Or you can run the test by using:
+
+```bash
+scala-cli run . --test --server=false -M CharacterRankingTests
 ```
+
+The CharacterRankingTests only tests part of this program, it doesn't make a real api request, it uses Sample JSON and tests the filter functions
+
