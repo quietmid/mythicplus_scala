@@ -1,4 +1,4 @@
-# Mythic+ Scala
+# Mythic+ Ranking
 
 A small project for learning how to fetch and decode API data with Scala. It recreates some of the Mythic+ leaderboard information I check on Raider.IO. I'm a big Mythic+ fan and was in the top 1% during Midnight Season 1.
 
